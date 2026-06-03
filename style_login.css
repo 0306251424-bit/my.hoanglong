@@ -1,0 +1,49 @@
+/* Căn giữa toàn bộ nội dung ra giữa màn hình */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: pink;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Định dạng hộp chứa nút */
+.box {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Định dạng thẻ button */
+.box button {
+    padding: 10px 24px;
+    border: 1px solid #e5e5ea;
+    border-radius: 8px;
+    background-color: #ffffff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Định dạng thẻ link bên trong button */
+.box button a {
+    text-decoration: none;
+    color: #1d1d1f;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+/* Hiệu ứng khi di chuột qua nút (Hover) */
+.box button:hover {
+    background-color: #0071e3;
+    border-color: #0071e3;
+}
+
+.box button:hover a {
+    color: #ffffff;
+}
